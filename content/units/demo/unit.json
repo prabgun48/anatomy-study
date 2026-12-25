@@ -1,0 +1,21 @@
+{
+  "format": "anatomy-study-unit",
+  "schemaVersion": 1,
+  "unit": {
+    "id": "demo",
+    "title": "Demo unit: plant anatomy",
+    "description": "Synthetic sample content for testing. Not course material.",
+    "version": 2
+  },
+  "topics": [
+    {
+      "id": "flower",
+      "title": "Flower structure"
+    },
+    {
+      "id": "leaf",
+      "title": "Leaf structure"
+    }
+  ],
+  "include": ["cards.json", "diagrams.json"]
+}

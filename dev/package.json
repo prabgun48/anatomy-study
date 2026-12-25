@@ -1,0 +1,18 @@
+{
+  "name": "anatomy-study-dev",
+  "private": true,
+  "type": "module",
+  "description": "Tools and tests. The site itself needs nothing in this folder.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "check": "node unit-tool.mjs check ../content/units/demo",
+    "test": "node --test --test-reporter=spec tests/unit/*.test.mjs",
+    "test:browser": "node --test --test-reporter=spec --test-concurrency=1 tests/browser/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.7"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

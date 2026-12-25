@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="application-name" content="Anatomy study">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#e4edec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#132328" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<title>Anatomy study</title>
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#/">Anatomy study</a>
+  <nav aria-label="Main">
+    <a href="#/">Study</a>
+    <a href="#/cards">Cards</a>
+    <a href="#/data">Units &amp; backup</a>
+    <button type="button" id="help" class="quiet">Help</button>
+  </nav>
+</header>
+<div id="notice" role="status"></div>
+<main id="view" tabindex="-1"><p id="loading">Loading your units…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>This site needs JavaScript to run.</noscript>
+<script>
+  // If the app does not start, say so instead of showing "Loading" forever.
+  (function () {
+    var box = document.getElementById('loading');
+    function explain(text) {
+      if (!box.isConnected) return;
+      box.textContent = text + ' ';
+      var again = document.createElement('button');
+      again.className = 'secondary';
+      again.textContent = 'Reload';
+      again.onclick = function () { location.reload(); };
+      box.append(again);
+    }
+    if (location.protocol === 'file:') {
+      box.innerHTML = 'The site has to be put online before it runs. <a href="guide.html">Open the guide</a> for the steps.';
+      return;
+    }
+    var stuck = 'The site did not finish loading. Your progress is safe on this device. Check the connection, then';
+    window.addEventListener('error', function () { explain(stuck); }, true);
+    setTimeout(function () { explain(stuck); }, 12000);
+  })();
+</script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

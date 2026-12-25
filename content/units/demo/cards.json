@@ -1,0 +1,63 @@
+{
+  "cards": [
+    {
+      "id": "pollen-source",
+      "type": "text",
+      "topic": "flower",
+      "category": "Function",
+      "front": "Which part of a flower produces pollen?",
+      "back": "The anther",
+      "answers": ["Anther", "Anthers"]
+    },
+    {
+      "id": "stamen-parts",
+      "type": "text",
+      "topic": "flower",
+      "category": "Terminology",
+      "front": "What are the two parts of a stamen, and what does each do?",
+      "back": "Anther: produces pollen.\nFilament: the stalk that holds the anther up.",
+      "note": "This card has no typed answers, so you reveal it and grade yourself."
+    },
+    {
+      "id": "ovary-fate",
+      "type": "text",
+      "topic": "flower",
+      "category": "Function",
+      "front": "After fertilization, what does the ovary of a flower develop into?",
+      "back": "The fruit",
+      "answers": ["Fruit"]
+    },
+    {
+      "id": "leaf-pores",
+      "type": "text",
+      "topic": "leaf",
+      "category": "Function",
+      "front": "What are the pores that let gases in and out of a leaf called?",
+      "back": "Stomata (singular: stoma)",
+      "answers": ["Stomata", "Stoma", "Stomate", "Stomates"]
+    },
+    {
+      "id": "img-stamen",
+      "type": "image",
+      "topic": "flower",
+      "category": "Identification",
+      "prompt": "Name this whole structure.",
+      "image": "images/stamen.svg",
+      "alt": "A thin stalk topped by a yellow two-lobed head",
+      "answers": ["Stamen", "Stamens"],
+      "note": "The male reproductive part: an anther on a filament."
+    },
+    {
+      "id": "img-sepal",
+      "type": "image",
+      "topic": "flower",
+      "category": "Identification",
+      "prompt": "Name the marked structure.",
+      "image": "images/flower.svg",
+      "alt": "Cutaway drawing of a flower with one part marked",
+      "marker": { "x": 0.7083, "y": 0.7153 },
+      "answers": ["Sepal", "Sepals"],
+      "note": "Sepals enclose and protect the bud before it opens."
+    }
+  ]
+}

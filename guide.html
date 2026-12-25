@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="application-name" content="Anatomy study">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>Set-up and care guide</title>
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .guide { max-width: 48rem; }
+  .guide h1 { margin-bottom: .75rem; }
+  .guide h2 { margin: 2.75rem 0 .75rem; padding-top: .75rem; border-top: 2px solid var(--ink); font-size: 1.375rem; }
+  .guide h3 { margin: 1.5rem 0 .5rem; }
+  .guide p, .guide ul, .guide ol { margin: 0 0 .875rem; }
+  .guide ol { padding-left: 1.75rem; list-style: decimal; }
+  .guide ul { padding-left: 1.5rem; list-style: disc; }
+  .guide li { margin-bottom: .5rem; }
+  .guide nav ol { columns: 2 16rem; }
+  .guide nav a { padding: 0; color: var(--vein-text); text-decoration: underline; }
+  .guide code { padding: .0625rem .3125rem; border-radius: 3px; background: var(--sheet); font-size: .9375em; overflow-wrap: anywhere; }
+  .guide table { width: 100%; margin-bottom: 1rem; border-collapse: collapse; }
+  .guide :is(th, td) { padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  @media (max-width: 40rem) { .guide :is(table, tbody, tr, td) { display: block; } .guide thead { display: none; } .guide td { border: 0; padding: 0 0 .25rem; } .guide td:first-child { padding-top: .75rem; font-weight: 700; } .guide td::before { content: attr(data-l); color: var(--soft); } }
+</style>
+</head>
+<body>
+<header id="top"><a class="brand" href="./index.html">Anatomy study</a><a href="./index.html">Open the site</a></header>
+<main class="guide">
+<h1>Set-up and care guide</h1>
+<p>Setting up takes about 15 minutes, once. Do it on a Mac or another computer. After that, the Chromebook only needs the web address.</p>
+
+<nav aria-label="Contents">
+<ol>
+  <li><a href="#check">Check the Chromebook first</a></li>
+  <li><a href="#github">Put the site on GitHub</a></li>
+  <li><a href="#chromebook">Set up the Chromebook</a></li>
+  <li><a href="#study">Study every day</a></li>
+  <li><a href="#units">Add or update a unit</a></li>
+  <li><a href="#cards">Write your own cards</a></li>
+  <li><a href="#correct">Correct a card or diagram</a></li>
+  <li><a href="#safe">Keep your progress safe</a></li>
+  <li><a href="#update">Update the website</a></li>
+  <li><a href="#trouble">When something goes wrong</a></li>
+</ol>
+</nav>
+
+<h2 id="check">1. Check the Chromebook first</h2>
+<p>Many schools block websites that end in <code>github.io</code>, because games are hosted there too. Find out before you do anything else:</p>
+<ol>
+  <li>On the school Chromebook, open <code>octocat.github.io</code>, a page made by GitHub.</li>
+  <li>If it opens, go on with step 2.</li>
+  <li>If it is blocked, ask your teacher or the school’s IT department to allow the address you will have: <code>YOUR-NAME.github.io/anatomy-study</code>. Until then, the site works on any other computer or phone.</li>
+</ol>
+
+<h2 id="github">2. Put the site on GitHub</h2>
+<p class="warn">Anyone can open a site published this way. Do not upload slides, textbook figures or anything else you may not share. <a href="#units">Step 5</a> shows how to use them privately.</p>
+
+<h3>Make an account and a repository</h3>
+<ol>
+  <li>Create a free account at <code>github.com</code> and confirm your email address. Your user name becomes part of the web address, so pick one you do not mind others seeing.</li>
+  <li>At the top right of any GitHub page, open the menu with the plus sign and choose <b>New repository</b>. A repository is a folder that GitHub keeps for you.</li>
+  <li>For <b>Repository name</b>, type <code>anatomy-study</code>.</li>
+  <li>Choose <b>Public</b>. The free plan needs this.</li>
+  <li>Turn on <b>Add README</b>.</li>
+  <li>Click <b>Create repository</b>.</li>
+</ol>
+
+<h3>Upload the files</h3>
+<ol>
+  <li>Double-click the ZIP file to unzip it, and open the <code>anatomy-study</code> folder that appears. You should see <code>index.html</code>, <code>guide.html</code>, and folders such as <code>js</code> and <code>content</code>.</li>
+  <li>In your repository, click <b>Add file</b>, then <b>Upload files</b>.</li>
+  <li>In the folder, select everything (Command-A on a Mac) and drag it onto the GitHub page. Drag what is <em>inside</em> the folder, not the folder itself.</li>
+  <li>Wait until all files are listed. There are about 50.</li>
+  <li>Below the list, choose to commit directly to the <code>main</code> branch if you are asked, and click <b>Commit changes</b>.</li>
+  <li>Check the result: <code>index.html</code> must be in the list on the repository’s first page. If you only see a folder called <code>anatomy-study</code>, the folder itself was dragged. Upload again as in step 3.</li>
+</ol>
+
+<h3>Switch the website on</h3>
+<ol>
+  <li>In the repository, click <b>Settings</b>, then <b>Pages</b> in the list on the left.</li>
+  <li>Under <b>Build and deployment</b>, set <b>Source</b> to <b>Deploy from a branch</b>.</li>
+  <li>Under <b>Branch</b>, choose <code>main</code> and <code>/ (root)</code>, then click <b>Save</b>.</li>
+  <li>Wait. The first time can take up to 10 minutes. Reload the Pages screen until it shows the address and a <b>Visit site</b> button.</li>
+</ol>
+<p>Your address is <code>https://YOUR-NAME.github.io/anatomy-study/</code>. The site starts with a small demo unit about plants, so you can try everything.</p>
+
+<h2 id="chromebook">3. Set up the Chromebook</h2>
+<ol>
+  <li><b>Open your address in Chrome and bookmark it</b> with the star at the end of the address bar. This is more than convenience: Chrome is less likely to clear a site you bookmarked or installed when space runs out.</li>
+  <li><b>Install it, if your school allows it.</b> Click the install icon at the right end of the address bar, or open the ⋮ menu and choose <b>Cast, save, and share</b>, then <b>Install page as app</b>. The site then opens in its own window, with more room for diagrams.</li>
+  <li><b>Send downloads to Google Drive.</b> In Chrome, open ⋮, <b>Settings</b>, <b>Downloads</b>. Next to the location, click <b>Change</b> and pick a folder in Google Drive, for example a new one called Anatomy study. From then on, every backup you save leaves the Chromebook by itself. Try it once: open <b>Units &amp; backup</b> on the site, click <b>Save a backup</b>, and check that the file is in that folder.</li>
+  <li><b>Test whether the Chromebook remembers.</b> Rate three demo cards, sign out of the Chromebook, sign in, and open the site. If the count of new cards is back where it started, your school erases Chromebooks when you sign out. In that case, save a backup after each study session and restore it before the next, or study on another device.</li>
+</ol>
+<p>After the first visit, the site also opens without an internet connection.</p>
+
+<h2 id="study">4. Study every day</h2>
+<ol>
+  <li>Open the site and press <kbd>Enter</kbd> to start the review.</li>
+  <li>Type the answer and press <kbd>Enter</kbd>. Leave it blank if you do not know.</li>
+  <li>Press <kbd>Enter</kbd> again to accept the outlined rating, or choose with <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd>.</li>
+</ol>
+<p>When the bell rings, close the lid. Every rating is saved the moment you give it, and unfinished diagrams and cram sessions wait for you.</p>
+<p><b>Before a test:</b> click <b>Only</b> next to the unit, then <b>Cram</b>. Cramming never changes when a card is due. <b>Missed cards</b> asks just the ones you got wrong. Click <b>Select all</b> afterwards.</p>
+<p><b>Help</b> at the top of the site lists all keys.</p>
+
+<h2 id="units">5. Add or update a unit</h2>
+<p>A unit is one file, for example <code>unit-1.json</code>. You get it from Claude: start a chat, attach your class materials and this ZIP file, and paste the prompt from <code>docs/UNIT_PROMPT.md</code>. Keep the unit files in your Google Drive folder.</p>
+
+<h3>Privately, for class materials</h3>
+<ol>
+  <li>On the site, open <b>Units &amp; backup</b> and click <b>Choose files</b>.</li>
+  <li>Pick the unit file. You can pick several at once.</li>
+  <li>Check what is shown and click <b>Import unit</b>.</li>
+</ol>
+<p>The unit is stored in this browser only, so repeat this on each device.</p>
+
+<h3>Published, only for material you may share</h3>
+<p>Where the prompt asks for the output, choose the folder. It holds the same unit with its pictures as separate files, which keeps the site quick when there are many units.</p>
+<ol>
+  <li>If the folder comes as a ZIP file, double-click it and find the folder <code>unit-1</code> inside.</li>
+  <li>In your repository on GitHub, open the folder <code>content</code>, then <code>units</code>. Click <b>Add file</b>, <b>Upload files</b>, drag the folder <code>unit-1</code> in, and click <b>Commit changes</b>.</li>
+  <li>Go back to <code>content</code> and open <code>units.txt</code>. Click the pencil, add a line with the folder’s name, <code>unit-1</code>, and click <b>Commit changes…</b>, then <b>Commit changes</b>.</li>
+  <li>Within about 10 minutes the unit appears on every device by itself.</li>
+</ol>
+<p>A single unit file works too, uploaded and listed the same way. Use it for units smaller than about 1 MB. To remove the demo unit, put a <code>#</code> in front of <code>demo</code> in <code>units.txt</code>.</p>
+
+<h3>Update a unit you already have</h3>
+<ol>
+  <li>On the site, open <b>Units &amp; backup</b> and click <b>Export</b> next to the unit. This file includes corrections you made.</li>
+  <li>Give it to Claude together with what should change.</li>
+  <li>Add the new file or folder the same way as before.</li>
+</ol>
+<p>Your progress stays, because it belongs to each card’s permanent id and not to the file. Before importing, the site tells you how many cards are kept. If it warns that most of your cards are missing, click <b>Cancel</b> and ask Claude to keep the existing ids.</p>
+
+<h2 id="cards">6. Write your own cards</h2>
+<ul>
+  <li>Press <kbd>N</kbd> on any page. Type the question, press <kbd>Tab</kbd>, type the answer, press <kbd>Ctrl</kbd>+<kbd>Enter</kbd>. The next blank card is ready, in the same unit and topic.</li>
+  <li><b>Many from notes</b> turns a list into cards. Write or paste one card per line, such as <code>Distal = farther from the trunk</code>. You see every card before it is added.</li>
+  <li>Tick <b>I will type the answer</b> for single terms. Leave it off for longer answers, which you flip and grade yourself.</li>
+  <li>If a unit does not exist yet, choose <b>New unit…</b> and call it <code>Unit 2</code>. When the real unit with the id <code>unit-2</code> arrives, your cards move into it.</li>
+</ul>
+
+<h2 id="correct">7. Correct a card or diagram</h2>
+<ul>
+  <li><b>Your answer was right but not accepted:</b> after checking, click <b>Always accept</b>. In a diagram, tick <b>Count as right</b> first.</li>
+  <li><b>A pin or a cover is in the wrong place:</b> open <b>Cards</b>, open the diagram, click <b>Move pins</b>, and drag it. Click <b>Done moving</b>.</li>
+  <li><b>One of your own cards has a mistake:</b> click <b>Edit</b> while studying it.</li>
+</ul>
+<p>Corrections stay on your device, are part of your backups, and survive updates of the unit.</p>
+
+<h2 id="safe">8. Keep your progress safe</h2>
+<table>
+  <thead><tr><th>What</th><th>Where it is</th><th>What can erase it</th><th>How it comes back</th></tr></thead>
+  <tbody>
+    <tr><td>Progress, your cards, corrections</td><td data-l="Where: ">In this browser</td><td data-l="Erased by: ">Clearing browsing data, a wiped or replaced Chromebook, or in Safari a week without a visit</td><td data-l="Comes back from: ">Your latest backup</td></tr>
+    <tr><td>Imported units</td><td data-l="Where: ">In this browser</td><td data-l="Erased by: ">The same</td><td data-l="Comes back from: ">The unit files in Google Drive</td></tr>
+    <tr><td>The site and published units</td><td data-l="Where: ">On GitHub</td><td data-l="Erased by: ">Only you</td><td data-l="Comes back from: ">GitHub, by itself</td></tr>
+  </tbody>
+</table>
+<p><b>Back up:</b> about once a week, the site offers it at the end of a session. Press <kbd>Enter</kbd> and the file is in your downloads. <b>Save a backup</b> under <b>Units &amp; backup</b> does the same at any time.</p>
+<p><b>Restore,</b> on a new, cleared or replaced device:</p>
+<ol>
+  <li>Open the site. Before studying, click <b>Restore a backup</b>.</li>
+  <li>Select the newest <code>anatomy-backup</code> file and all your unit files together.</li>
+  <li>Click <b>Restore</b>.</li>
+</ol>
+<p><b>Two devices</b> do not sync. Pick one for daily reviews. To take your progress along, save a backup on the first, then on the second click <b>Choose files</b> and <b>Combine with this device</b>. The newer result of each card wins, so an old file cannot undo recent work.</p>
+<ul>
+  <li><b>Safe:</b> updating the website, updating units, renaming the repository, clearing “Cached images and files”.</li>
+  <li><b>Not safe without a backup:</b> clearing “Cookies and other site data”, changing your GitHub user name, switching to another browser or browser profile.</li>
+  <li><b>Never kept:</b> anything you do in an Incognito or Guest window.</li>
+  <li><b>On a Mac, use Chrome.</b> Safari erases a site’s data after seven days of browsing without a visit to it, unless you add the site to the Dock and open it from there.</li>
+</ul>
+
+<h2 id="update">9. Update the website</h2>
+<p>When you get a new ZIP file of the website itself:</p>
+<ol>
+  <li>Save a backup on each device. Updates do not touch progress, but it costs one click.</li>
+  <li>Unzip the file. If there is a folder called <code>content</code> in it, <b>delete that folder from the unzipped copy</b>. It would replace your own list of published units.</li>
+  <li>In your repository, click <b>Add file</b>, <b>Upload files</b>, and drag in everything that is left. Files with the same name are replaced.</li>
+  <li>Click <b>Commit changes</b> and wait up to 10 minutes.</li>
+  <li>Open the site. The version number is at the bottom of <b>Units &amp; backup</b>.</li>
+</ol>
+<p><b>Did you already publish the first version, from before this guide?</b> Upload everything this one time, including <code>content</code>. Leftovers called <code>schema</code>, <code>tests</code>, <code>tools</code> and <code>package.json</code> do no harm and can be deleted. Your progress moves to the new version the first time you open it. If the site says that an older version is open in another tab, close that tab.</p>
+
+<h2 id="trouble">10. When something goes wrong</h2>
+<table>
+  <thead><tr><th>What you see</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td>404, “There isn’t a GitHub Pages site here”</td><td>Wait 10 minutes. Then check that <b>Settings</b>, <b>Pages</b> shows an address, and that <code>index.html</code> is on the repository’s first page.</td></tr>
+    <tr><td>A change does not show up</td><td>Wait 10 minutes, close the site and open it again. The <b>Actions</b> tab of the repository shows whether publishing finished.</td></tr>
+    <tr><td>“Some published units did not load”</td><td>Open <b>Units &amp; backup</b>. It names the unit and the reason, most often a different spelling in <code>units.txt</code>.</td></tr>
+    <tr><td>“Your units did not load”</td><td>The connection dropped. Your progress is safe. Click <b>Try again</b>.</td></tr>
+    <tr><td>A unit file “has problems”</td><td>Nothing was changed. Copy the list of problems into the chat with Claude.</td></tr>
+    <tr><td>All cards are new again</td><td>Check that you are in the same browser and profile, at the same address, and not in Incognito. If so, the browser was cleared: <a href="#safe">restore a backup</a> before you study.</td></tr>
+    <tr><td>You deleted or replaced the wrong file on GitHub</td><td>Upload the right one again. GitHub also keeps older versions: open the file and click <b>History</b>.</td></tr>
+    <tr><td>You want to start over completely</td><td>In Chrome, open the site, click the icon at the left end of the address bar, then <b>Cookies and site data</b>, and delete the site’s data. This cannot be undone.</td></tr>
+  </tbody>
+</table>
+<p>GitHub and Chrome rename their buttons now and then. If one is missing, look for the closest match.</p>
+<p><a href="./index.html">Open the site</a></p>
+</main>
+</body>
+</html>

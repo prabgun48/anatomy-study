@@ -1,0 +1,97 @@
+{
+  "diagrams": [
+    {
+      "id": "flower-parts",
+      "topic": "flower",
+      "category": "Identification",
+      "title": "Parts of a flower",
+      "image": "images/flower.svg",
+      "alt": "Cutaway drawing of a flower with numbered pins",
+      "exercises": ["label"],
+      "hotspots": [
+        {
+          "id": "petal",
+          "answers": ["Petal", "Petals"],
+          "target": { "x": 0.2083, "y": 0.3681 }
+        },
+        {
+          "id": "stigma",
+          "answers": ["Stigma"],
+          "target": { "x": 0.5, "y": 0.4028 }
+        },
+        {
+          "id": "style",
+          "answers": ["Style"],
+          "target": { "x": 0.5, "y": 0.5 }
+        },
+        {
+          "id": "anther",
+          "answers": ["Anther"],
+          "target": { "x": 0.6417, "y": 0.4417 }
+        },
+        {
+          "id": "filament",
+          "answers": ["Filament"],
+          "target": { "x": 0.3867, "y": 0.6042 }
+        },
+        {
+          "id": "ovary",
+          "answers": ["Ovary"],
+          "target": { "x": 0.5, "y": 0.6528 }
+        },
+        {
+          "id": "receptacle",
+          "answers": ["Receptacle", "Torus", "Thalamus"],
+          "target": { "x": 0.5, "y": 0.7722 },
+          "hint": "The thickened base that the other parts attach to"
+        },
+        {
+          "id": "pedicel",
+          "answers": ["Pedicel", "Stalk", "Flower stalk"],
+          "target": { "x": 0.5, "y": 0.9028 }
+        }
+      ]
+    },
+    {
+      "id": "leaf-parts",
+      "topic": "leaf",
+      "category": "Identification",
+      "title": "Parts of a leaf",
+      "image": "images/leaf-labeled.svg",
+      "alt": "Drawing of a leaf with leader lines to its parts",
+      "exercises": ["label", "occlusion"],
+      "hotspots": [
+        {
+          "id": "petiole",
+          "answers": ["Petiole", "Leaf stalk"],
+          "mask": { "x": 0.0833, "y": 0.7278, "w": 0.1146, "h": 0.0704 }
+        },
+        {
+          "id": "midrib",
+          "answers": ["Midrib", "Midvein", "Main vein"],
+          "mask": { "x": 0.4375, "y": 0.8852, "w": 0.1042, "h": 0.0704 }
+        },
+        {
+          "id": "vein",
+          "answers": ["Vein", "Lateral vein", "Secondary vein"],
+          "mask": { "x": 0.2917, "y": 0.0796, "w": 0.0771, "h": 0.0704 }
+        },
+        {
+          "id": "blade",
+          "answers": ["Blade", "Lamina", "Leaf blade"],
+          "mask": { "x": 0.5729, "y": 0.0611, "w": 0.0917, "h": 0.0704 }
+        },
+        {
+          "id": "margin",
+          "answers": ["Margin", "Leaf margin", "Edge"],
+          "mask": { "x": 0.7604, "y": 0.8019, "w": 0.1104, "h": 0.0704 }
+        },
+        {
+          "id": "apex",
+          "answers": ["Apex", "Leaf apex", "Tip"],
+          "mask": { "x": 0.8854, "y": 0.2833, "w": 0.0833, "h": 0.0704 }
+        }
+      ]
+    }
+  ]
+}

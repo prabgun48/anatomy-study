@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#fff"/>
+<g stroke="#2b3d3f" stroke-width="3" stroke-linejoin="round" fill="none">
+<path d="M80 306c60 2 110-4 165-12" stroke="#5d7f45" stroke-width="12" stroke-linecap="round"/>
+<path d="M240 292C340 110 640 100 806 260 690 420 380 460 240 292z" fill="#a9c98b"/>
+<path d="M240 292C420 276 620 270 806 260" stroke="#5d7f45" stroke-width="7"/>
+<path d="M330 284c30-40 62-74 112-108M330 284c40 34 70 58 120 88M460 278c30-46 66-84 116-114M460 278c40 40 76 70 130 98M600 270c22-34 50-58 88-78M600 270c30 34 58 56 100 78" stroke="#5d7f45" stroke-width="4"/>
+</g>
+<g stroke="#17313a" stroke-width="2"><path d="M135.0 390L170 298"/><path d="M470.0 475L500 276"/><path d="M317.0 78L404 200"/><path d="M594.0 68L600 200"/><path d="M783.0 430L700 357"/><path d="M878.0 188L806 258"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#17313a">
+<text x="90" y="420" textLength="90">Petiole</text>
+<text x="430" y="505" textLength="80">Midrib</text>
+<text x="290" y="70" textLength="54">Vein</text>
+<text x="560" y="60" textLength="68">Blade</text>
+<text x="740" y="460" textLength="86">Margin</text>
+<text x="860" y="180" textLength="60">Apex</text>
+</g></svg>
